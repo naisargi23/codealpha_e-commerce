@@ -1,0 +1,4 @@
+node_modules/
+shopwave.db
+.env
+*.log

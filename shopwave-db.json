@@ -1,0 +1,166 @@
+{
+  "users": [
+    {
+      "id": "639bca62-b005-4b61-a296-faad253c746c",
+      "name": "naisargi",
+      "email": "naisargi@gmail.com",
+      "password": "$2a$12$Qbm8akGdkr78hRU.wLhYJel9aDzdOnKJ5IHuLY/dpxVbpiHQzOlwC",
+      "createdAt": "2026-07-04T12:09:31.528Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "6941b25d-af17-4501-897f-ee38a8ffe784",
+      "name": "Wireless Noise-Cancelling Headphones",
+      "description": "Premium over-ear headphones with active noise cancellation, 30-hour battery life, and crystal-clear audio for immersive listening experiences.",
+      "price": 249.99,
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80",
+      "category": "Electronics",
+      "stock": 45,
+      "createdAt": "2026-07-04T12:04:21.822Z"
+    },
+    {
+      "id": "0bf42cff-d605-473b-9631-6b973536cdc7",
+      "name": "Minimalist Leather Watch",
+      "description": "Elegant timepiece with a genuine leather strap, sapphire crystal glass, and Swiss movement. Water-resistant up to 50 meters.",
+      "price": 189.99,
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80",
+      "category": "Accessories",
+      "stock": 30,
+      "createdAt": "2026-07-04T12:04:21.822Z"
+    },
+    {
+      "id": "54aacb4e-3e46-4728-a0b2-09cfcda2b7a4",
+      "name": "Ergonomic Mechanical Keyboard",
+      "description": "Full-size mechanical keyboard with Cherry MX switches, RGB backlighting, and an aluminum frame. Perfect for programmers and gamers.",
+      "price": 129.99,
+      "image": "https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=600&q=80",
+      "category": "Electronics",
+      "stock": 60,
+      "createdAt": "2026-07-04T12:04:21.822Z"
+    },
+    {
+      "id": "93ac05ff-eeff-4713-a308-1a9afbe6e9c6",
+      "name": "Portable Bluetooth Speaker",
+      "description": "360° sound, 24-hour playtime, IPX7 waterproof rating. The perfect companion for outdoor adventures.",
+      "price": 89.99,
+      "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&q=80",
+      "category": "Electronics",
+      "stock": 80,
+      "createdAt": "2026-07-04T12:04:21.822Z"
+    },
+    {
+      "id": "ebbebfa0-2b56-4029-82e7-7a684d79b771",
+      "name": "Premium Yoga Mat",
+      "description": "Eco-friendly, non-slip yoga mat with alignment lines and carrying strap. 6mm thickness for superior joint support.",
+      "price": 59.99,
+      "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600&q=80",
+      "category": "Sports",
+      "stock": 96,
+      "createdAt": "2026-07-04T12:04:21.822Z"
+    },
+    {
+      "id": "8d64e502-2586-492d-a08e-296c693d7903",
+      "name": "Stainless Steel Water Bottle",
+      "description": "Double-wall vacuum insulated bottle keeps drinks cold 24 hours, hot 12 hours. BPA-free, leak-proof lid. 32oz capacity.",
+      "price": 34.99,
+      "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&q=80",
+      "category": "Sports",
+      "stock": 150,
+      "createdAt": "2026-07-04T12:04:21.822Z"
+    },
+    {
+      "id": "e1c2c0a1-0455-43ba-b080-4b1f56d6c0a2",
+      "name": "Designer Sunglasses",
+      "description": "UV400 polarized lenses with a lightweight titanium frame. Comes with a premium case and cleaning cloth.",
+      "price": 149.99,
+      "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=80",
+      "category": "Accessories",
+      "stock": 40,
+      "createdAt": "2026-07-04T12:04:21.822Z"
+    },
+    {
+      "id": "0086bc05-e4e8-4a26-b61a-2b01efbc8137",
+      "name": "Ceramic Pour-Over Coffee Set",
+      "description": "Handcrafted ceramic dripper with a matching carafe. Comes with a pack of filters. Brews 2-4 cups at once.",
+      "price": 79.99,
+      "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80",
+      "category": "Home",
+      "stock": 54,
+      "createdAt": "2026-07-04T12:04:21.822Z"
+    },
+    {
+      "id": "885bf4bb-b1be-4dbd-8343-7c10fc81f409",
+      "name": "Linen Throw Blanket",
+      "description": "Soft, breathable, and durable. Hand-woven from 100% pure linen. Perfect for cozy evenings. Available in multiple colors.",
+      "price": 69.99,
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=80",
+      "category": "Home",
+      "stock": 70,
+      "createdAt": "2026-07-04T12:04:21.823Z"
+    },
+    {
+      "id": "9f93b781-cb62-4d4d-ba7c-8d32dcd2637b",
+      "name": "Running Shoes",
+      "description": "Lightweight, breathable mesh upper with responsive foam cushioning. Ideal for road running and daily training.",
+      "price": 119.99,
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80",
+      "category": "Sports",
+      "stock": 85,
+      "createdAt": "2026-07-04T12:04:21.823Z"
+    }
+  ],
+  "orders": [
+    {
+      "id": "c4810a33-27ad-44f8-b8c4-69ede15d182d",
+      "userId": "639bca62-b005-4b61-a296-faad253c746c",
+      "items": [
+        {
+          "productId": "ebbebfa0-2b56-4029-82e7-7a684d79b771",
+          "name": "Premium Yoga Mat",
+          "price": 59.99,
+          "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600&q=80",
+          "quantity": 1
+        }
+      ],
+      "total": 59.99,
+      "shipping": {
+        "name": "naisargi",
+        "address": "sdeiecfnd",
+        "city": "dei8frh",
+        "zip": "13362"
+      },
+      "status": "processing",
+      "createdAt": "2026-07-04T12:11:13.318Z"
+    },
+    {
+      "id": "be05c6d2-98e2-4b82-8f51-0ae26ab8bbe7",
+      "userId": "639bca62-b005-4b61-a296-faad253c746c",
+      "items": [
+        {
+          "productId": "0086bc05-e4e8-4a26-b61a-2b01efbc8137",
+          "name": "Ceramic Pour-Over Coffee Set",
+          "price": 79.99,
+          "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80",
+          "quantity": 1
+        },
+        {
+          "productId": "ebbebfa0-2b56-4029-82e7-7a684d79b771",
+          "name": "Premium Yoga Mat",
+          "price": 59.99,
+          "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=600&q=80",
+          "quantity": 3
+        }
+      ],
+      "total": 259.96,
+      "shipping": {
+        "name": "naisargi",
+        "address": "narmada park",
+        "city": "bharuch",
+        "zip": "28248234"
+      },
+      "status": "processing",
+      "createdAt": "2026-07-04T13:13:31.526Z"
+    }
+  ]
+}
